@@ -1,7 +1,8 @@
 # Site du Recto Verso — guide de modification
 
 Site statique (HTML, CSS, JavaScript, sans outil de construction) du restaurant Recto Verso,
-814, ch. Pierre-Péladeau, Sainte-Adèle. Hébergé sur Cloudflare Pages : chaque changement
+814, ch. Pierre-Péladeau, Sainte-Adèle. Hébergé sur Cloudflare (projet Workers « site-recto-verso », adresse de test
+https://site-recto-verso.marc-cb2.workers.dev) : chaque changement
 poussé sur la branche `main` est publié automatiquement en environ une minute.
 
 Les demandes viennent surtout de Bruno Léger (chef propriétaire) et de Marc Brunelle, souvent
