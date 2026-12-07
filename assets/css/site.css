@@ -1,0 +1,273 @@
+/* =====================================================================
+   RECTO VERSO — feuille de style du site
+   Couleurs et polices : section « Réglages » ci-dessous.
+   ===================================================================== */
+
+/* ---------- Réglages ---------- */
+:root {
+  --paper: #fbf6ec;
+  --paper-2: #f3ead9;
+  --ink: #2a1f1a;
+  --soft: #6f6157;
+  --rule: #e2d5c1;
+  --wine: #7f0e12;
+  --wine-2: #9b1d22;
+  --gold: #b79765;
+  --night: #221915;
+  --night-soft: #c9bba9;
+  --font-title: "Josefin Sans", "Futura", sans-serif;
+  --font-body: "Quicksand", "Helvetica Neue", Arial, sans-serif;
+  --header-h: 76px;
+  --wrap: 1140px;
+}
+
+/* ---------- Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 12px); -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font-body); font-size: 17px; line-height: 1.6; font-weight: 500; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--wine); text-underline-offset: 3px; }
+a:hover { color: var(--wine-2); }
+h1, h2, h3, h4 { font-family: var(--font-title); font-weight: 700; line-height: 1.15; margin: 0 0 .5em; letter-spacing: .01em; }
+h1 { font-size: clamp(2.4rem, 6vw, 4.4rem); }
+h2 { font-size: clamp(1.9rem, 4vw, 2.8rem); }
+h3 { font-size: 1.35rem; }
+p { margin: 0 0 1em; }
+:focus-visible { outline: 2px solid var(--wine); outline-offset: 3px; }
+.wrap { width: min(100% - 40px, var(--wrap)); margin-inline: auto; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
+.skip { position: absolute; left: -999px; top: 8px; background: var(--wine); color: #fff; padding: 8px 14px; z-index: 200; }
+.skip:focus { left: 8px; }
+
+/* ---------- Boutons ---------- */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; padding: 12px 24px; border-radius: 999px; border: 2px solid var(--wine); background: var(--wine); color: #fff; font-family: var(--font-title); font-size: 1rem; font-weight: 700; letter-spacing: .03em; text-decoration: none; cursor: pointer; transition: background .2s, color .2s, border-color .2s; }
+.btn:hover { background: var(--wine-2); border-color: var(--wine-2); color: #fff; }
+.btn--ghost { background: transparent; color: var(--wine); }
+.btn--ghost:hover { background: var(--wine); color: #fff; }
+.btn--light { background: var(--paper); border-color: var(--paper); color: var(--wine); }
+.btn--light:hover { background: transparent; color: var(--paper); border-color: var(--paper); }
+.btn--line-light { background: transparent; border-color: rgba(255,255,255,.8); color: #fff; }
+.btn--line-light:hover { background: #fff; color: var(--wine); border-color: #fff; }
+
+/* ---------- En-tête (reste en haut) ---------- */
+.site-header { position: sticky; top: 0; z-index: 50; height: var(--header-h); background: rgba(251,246,236,.96); backdrop-filter: blur(6px); border-bottom: 1px solid var(--rule); }
+.site-header .wrap { height: 100%; display: flex; align-items: center; gap: 24px; }
+.brand { display: block; flex: none; }
+.brand img { height: 60px; width: auto; }
+.nav { margin-left: auto; }
+.nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 26px; }
+.nav a { color: var(--ink); text-decoration: none; font-family: var(--font-title); font-weight: 700; font-size: .98rem; padding: 6px 0; border-bottom: 2px solid transparent; }
+.nav a:hover, .nav a[aria-current="page"] { color: var(--wine); border-color: var(--gold); }
+.header-cta { display: flex; gap: 10px; }
+.header-cta .btn { min-height: 42px; padding: 9px 18px; font-size: .92rem; }
+.menu-toggle { display: none; margin-left: auto; width: 46px; height: 46px; border: 0; background: transparent; cursor: pointer; color: var(--ink); }
+.menu-toggle span, .menu-toggle span::before, .menu-toggle span::after { display: block; width: 24px; height: 2px; background: currentColor; margin: 0 auto; position: relative; transition: transform .2s; }
+.menu-toggle span::before, .menu-toggle span::after { content: ""; position: absolute; left: 0; }
+.menu-toggle span::before { top: -7px; } .menu-toggle span::after { top: 7px; }
+.nav-open .menu-toggle span { background: transparent; }
+.nav-open .menu-toggle span::before { transform: translateY(7px) rotate(45deg); }
+.nav-open .menu-toggle span::after { transform: translateY(-7px) rotate(-45deg); }
+
+@media (max-width: 1020px) {
+  :root { --header-h: 64px; }
+  .brand img { height: 42px; }
+  .menu-toggle { display: block; }
+  .header-cta .btn--ghost { display: none; }
+  .header-cta { order: 2; }
+  .nav { position: fixed; inset: var(--header-h) 0 auto 0; background: var(--paper); border-bottom: 1px solid var(--rule); padding: 8px 20px 24px; display: none; box-shadow: 0 16px 30px rgba(0,0,0,.08); }
+  .nav-open .nav { display: block; }
+  .nav ul { flex-direction: column; gap: 0; }
+  .nav li a { display: block; padding: 14px 0; border-bottom: 1px solid var(--rule); font-size: 1.15rem; }
+  .nav .nav-extra { display: block; }
+}
+@media (max-width: 480px) { .header-cta .btn { padding: 8px 14px; font-size: .85rem; } }
+.nav .nav-extra { display: none; }
+
+/* ---------- Héros ---------- */
+.hero { position: relative; min-height: min(86vh, 760px); display: grid; align-items: end; color: #fff; overflow: hidden; background: var(--night); }
+.hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%; }
+.hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,12,9,.05) 25%, rgba(20,12,9,.78) 100%); }
+.hero .wrap { position: relative; z-index: 1; padding: 120px 0 72px; }
+.hero h1 { max-width: 13ch; margin-bottom: .3em; }
+.hero .eyebrow { color: #e9d3a8; }
+.hero p { font-size: clamp(1.05rem, 2vw, 1.3rem); max-width: 40ch; color: #f4ebde; }
+.hero .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.hero--page { min-height: 46vh; }
+.hero--page .wrap { padding: 100px 0 48px; }
+
+/* Bandeau d'infos pratiques */
+.infobar { background: var(--wine); color: #fff; font-family: var(--font-title); font-weight: 700; font-size: .98rem; }
+.infobar .wrap { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 34px; padding: 14px 0; text-align: center; }
+.infobar a { color: #fff; text-decoration: none; }
+.infobar a:hover { text-decoration: underline; }
+
+/* ---------- Sections ---------- */
+.section { padding: clamp(64px, 9vw, 120px) 0; }
+.section--tint { background: var(--paper-2); }
+.section--night { background: var(--night); color: #f4ebde; }
+.section--night h2, .section--night h3 { color: #fff; }
+.section-head { max-width: 680px; margin: 0 auto 48px; text-align: center; }
+.section-head p { color: var(--soft); font-size: 1.1rem; }
+.section--night .section-head p { color: var(--night-soft); }
+.eyebrow { display: block; font-family: var(--font-title); color: var(--gold); font-weight: 700; font-size: 1rem; margin-bottom: 10px; }
+
+.split { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(32px, 6vw, 90px); align-items: center; }
+.split--rev > :first-child { order: 2; }
+.split .text p { font-size: 1.08rem; }
+.split .text .btn { margin-top: 10px; }
+.photo { border-radius: 4px; overflow: hidden; }
+.photo img { width: 100%; height: 100%; object-fit: cover; }
+.photo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; }
+.photo-pair .photo:nth-child(2) { margin-top: 56px; }
+@media (max-width: 860px) {
+  .split { grid-template-columns: 1fr; }
+  .split--rev > :first-child { order: 0; }
+}
+
+/* Deux tuiles : À boire / Carte des vins */
+.tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.tile { position: relative; min-height: 440px; display: flex; align-items: flex-end; color: #fff; text-decoration: none; border-radius: 4px; overflow: hidden; background: var(--night); }
+.tile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+.tile::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 35%, rgba(20,12,9,.85)); }
+.tile .tile-body { position: relative; z-index: 1; padding: 30px; }
+.tile h3 { font-size: clamp(1.6rem, 3vw, 2.1rem); color: #fff; margin-bottom: .25em; }
+.tile p { margin: 0 0 16px; color: #efe4d4; max-width: 36ch; }
+.tile .fake-link { font-family: var(--font-title); font-weight: 700; color: var(--gold); }
+.tile:hover img { transform: scale(1.04); }
+.tile:hover { color: #fff; }
+@media (max-width: 760px) { .tiles { grid-template-columns: 1fr; } .tile { min-height: 340px; } }
+
+/* Engagements */
+.badges { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 12px; }
+.badge { border-top: 2px solid var(--gold); padding-top: 18px; }
+.badge h3 { font-size: 1.15rem; }
+.badge p { color: var(--soft); margin: 0; }
+@media (max-width: 760px) { .badges { grid-template-columns: 1fr; } }
+
+/* Avis */
+.reviews { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+.review { margin: 0; padding: 30px; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.12); border-radius: 4px; }
+.review .stars { color: var(--gold); letter-spacing: 3px; font-size: 1rem; margin-bottom: 10px; }
+.review blockquote { margin: 0 0 14px; font-size: 1.08rem; line-height: 1.6; color: #f4ebde; }
+.review figcaption { color: var(--night-soft); font-size: .92rem; }
+@media (max-width: 760px) { .reviews { grid-template-columns: 1fr; } }
+
+/* Pour emporter */
+.takeout { display: grid; grid-template-columns: 1fr auto; gap: 24px 48px; align-items: center; padding: clamp(28px, 5vw, 48px); border: 1px solid var(--rule); background: #fff; border-radius: 4px; }
+.takeout h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); }
+.takeout p { margin: 0; color: var(--soft); max-width: 62ch; }
+@media (max-width: 760px) { .takeout { grid-template-columns: 1fr; } }
+
+/* Contact */
+.contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 24px 32px; }
+.contact-grid h3 { font-size: 1.1rem; color: var(--wine); }
+.contact-grid p { margin: 0 0 .4em; }
+.map { margin-top: 40px; border-radius: 4px; overflow: hidden; border: 1px solid var(--rule); }
+.map iframe { display: block; width: 100%; height: 360px; border: 0; }
+@media (max-width: 760px) { .contact-grid { grid-template-columns: 1fr; } }
+
+/* ---------- Infolettre ---------- */
+.news { background: var(--wine); color: #fff; padding: clamp(48px, 7vw, 80px) 0; }
+.news .wrap { display: grid; grid-template-columns: 1fr 1.15fr; gap: clamp(24px, 5vw, 64px); align-items: center; }
+.news h2 { color: #fff; font-size: clamp(1.6rem, 3.2vw, 2.3rem); }
+.news p { color: #f3dfd9; margin: 0; }
+.news-fields { display: grid; grid-template-columns: 1fr 1.4fr auto; gap: 10px; align-items: end; }
+.news-fields label span { display: block; font-size: .85rem; margin-bottom: 6px; color: #f3dfd9; }
+.news input[type="text"], .news input[type="email"] { width: 100%; font: inherit; font-size: 16px; padding: 13px 14px; border: 1px solid transparent; border-radius: 8px; background: rgba(255,255,255,.12); color: #fff; }
+.news input::placeholder { color: rgba(255,255,255,.6); }
+.news input:focus { outline: none; border-color: var(--gold); background: rgba(255,255,255,.18); }
+.news button { font-family: var(--font-title); font-size: 1rem; font-weight: 700; padding: 14px 22px; border: 0; border-radius: 8px; background: var(--paper); color: var(--wine); cursor: pointer; white-space: nowrap; }
+.news button:hover { background: #fff; }
+.news button[disabled] { opacity: .6; cursor: wait; }
+.news-consent { display: flex; gap: 10px; margin-top: 14px; font-size: .85rem; color: #f3dfd9; line-height: 1.5; cursor: pointer; }
+.news-consent input { margin-top: 3px; accent-color: var(--gold); flex: none; }
+.news-consent a { color: #fff; }
+.news-msg { margin: 12px 0 0; min-height: 1.4em; font-weight: 600; }
+@media (max-width: 860px) { .news .wrap { grid-template-columns: 1fr; } .news-fields { grid-template-columns: 1fr; } .news button { width: 100%; } }
+
+/* ---------- Pied de page ---------- */
+.site-footer { background: var(--night); color: var(--night-soft); padding: 64px 0 28px; font-size: .95rem; }
+.site-footer .cols { display: grid; grid-template-columns: 1.3fr 1fr 1fr 1fr; gap: 32px; }
+.site-footer h3 { color: #fff; font-size: 1rem; margin-bottom: 14px; }
+.site-footer a { color: #f4ebde; text-decoration: none; }
+.site-footer a:hover { color: var(--gold); text-decoration: underline; }
+.site-footer ul { list-style: none; margin: 0; padding: 0; }
+.site-footer li { margin-bottom: 8px; }
+.site-footer .logo-light { width: 200px; height: auto; filter: brightness(0) invert(1); opacity: .9; margin-bottom: 14px; }
+.site-footer .legal { border-top: 1px solid rgba(255,255,255,.12); margin-top: 48px; padding-top: 20px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; font-size: .85rem; }
+@media (max-width: 860px) { .site-footer .cols { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .site-footer .cols { grid-template-columns: 1fr; } }
+
+/* ---------- Fenêtre de réservation Libro ---------- */
+.booking { position: fixed; inset: 0; z-index: 300; display: flex; align-items: center; justify-content: center; }
+.booking[hidden] { display: none; }
+.booking__backdrop { position: absolute; inset: 0; background: rgba(20,12,9,.65); }
+.booking__panel { position: relative; width: min(560px, 100%); height: min(820px, 92vh); background: #fff; color: var(--ink); border-radius: 12px; display: flex; flex-direction: column; overflow: hidden; box-shadow: 0 24px 60px rgba(0,0,0,.35); }
+.booking__head { display: flex; align-items: center; justify-content: space-between; padding: 12px 18px; border-bottom: 1px solid var(--rule); }
+.booking__head h2 { margin: 0; font-size: 1.2rem; }
+.booking__close { font-size: 30px; line-height: 1; width: 44px; height: 44px; border: 0; background: transparent; cursor: pointer; color: inherit; }
+.booking__frame { flex: 1; width: 100%; border: 0; }
+.booking__help { margin: 0; padding: 10px 18px 14px; font-size: .82rem; color: var(--soft); border-top: 1px solid var(--rule); }
+body.no-scroll { overflow: hidden; }
+@media (max-width: 600px) {
+  .booking__panel { width: 100%; height: 100%; border-radius: 0; }
+  .booking__head { padding-top: calc(12px + env(safe-area-inset-top, 0px)); }
+  .booking__help { padding-bottom: calc(14px + env(safe-area-inset-bottom, 0px)); }
+}
+
+/* ---------- Menus tirés de Google Sheets (menu du moment, à boire) ---------- */
+.carte { max-width: 780px; margin: 0 auto; }
+.carte__section { margin: 0 0 72px; }
+.carte__section:last-child { margin-bottom: 0; }
+.carte__section > h2 { text-align: center; font-size: clamp(1.7rem, 3.6vw, 2.3rem); margin-bottom: 8px; }
+.carte__section > h2::after { content: ""; display: block; width: 46px; height: 2px; background: var(--gold); margin: 14px auto 0; }
+.carte__intro, .carte__outro { text-align: center; color: var(--soft); font-style: italic; max-width: 60ch; margin: 0 auto 30px; }
+.carte__outro { margin: 26px auto 0; }
+.carte__sub { font-size: 1.05rem; color: var(--wine); margin: 32px 0 14px; padding-bottom: 6px; border-bottom: 1px solid var(--rule); }
+.item { margin: 0 0 22px; }
+.item__head { display: flex; align-items: baseline; gap: 10px; }
+.item__name { font-family: var(--font-title); font-size: 1.12rem; font-weight: 700; margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.item__leader { flex: 1; border-bottom: 2px dotted var(--rule); transform: translateY(-5px); min-width: 20px; }
+.item__price { font-family: var(--font-title); font-weight: 700; color: var(--wine); white-space: nowrap; }
+.item__desc { margin: 3px 0 0; color: var(--soft); line-height: 1.55; }
+.item__tag { display: inline-block; margin-left: 8px; padding: 1px 9px; border: 1px solid var(--gold); border-radius: 999px; color: #8a6d3f; font-family: var(--font-body); font-size: .72rem; font-weight: 600; vertical-align: middle; }
+.carte__legend { border-top: 1px solid var(--rule); margin-top: 48px; padding-top: 20px; font-size: .9rem; color: var(--soft); line-height: 1.9; text-align: center; }
+.carte__legend strong { color: var(--wine); }
+.carte__status { text-align: center; color: var(--soft); padding: 24px 0; }
+
+/* ---------- Carte des vins (cave) ---------- */
+.cave { max-width: 760px; margin: 0 auto; }
+.cave__bar { position: sticky; top: var(--header-h); z-index: 20; background: var(--paper); padding: 14px 0 0; border-bottom: 1px solid var(--rule); }
+.cave__search input { width: 100%; font: inherit; font-size: 16px; padding: 12px 16px; border: 1px solid var(--rule); border-radius: 10px; background: #fff; color: var(--ink); }
+.cave__filters { display: flex; gap: 8px; margin: 10px 0 0; flex-wrap: wrap; }
+.cave button, .cave__nav a { font: inherit; font-size: .95rem; font-weight: 600; min-height: 40px; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--rule); background: #fff; color: var(--ink); cursor: pointer; text-decoration: none; white-space: nowrap; display: inline-flex; align-items: center; }
+.cave button[aria-pressed="true"] { background: var(--wine); border-color: var(--wine); color: #fff; }
+.cave [hidden] { display: none !important; }
+.cave__nav { display: flex; gap: 8px; overflow-x: auto; padding: 10px 0 12px; scrollbar-width: none; }
+.cave__nav::-webkit-scrollbar { display: none; }
+.cave__nav a { background: var(--paper-2); border-color: transparent; }
+.cave__count { margin: 14px 0 0; font-size: .9rem; color: var(--soft); }
+.cave__sec { scroll-margin-top: calc(var(--header-h) + var(--bar-h, 150px) + 8px); }
+.cave__sec > h2 { font-size: 1.8rem; margin: 40px 0 6px; color: var(--wine); }
+.cave__intro { margin: 0 0 8px; color: var(--soft); font-style: italic; }
+.cave__pays { font-size: 1.15rem; margin: 28px 0 2px; padding-bottom: 6px; border-bottom: 2px solid var(--ink); }
+.cave__reg { font-size: .95rem; margin: 18px 0 0; color: var(--soft); font-weight: 700; }
+.wine { display: grid; grid-template-columns: 1fr auto; gap: 4px 16px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+.wine__name { font-family: var(--font-title); font-size: 1.04rem; font-weight: 700; line-height: 1.35; margin: 0; }
+.wine__year { font-weight: 400; color: var(--soft); }
+.wine__desc { margin: 2px 0 0; color: var(--soft); font-size: .95rem; line-height: 1.45; }
+.wine__tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.wine__tags span { font-size: .75rem; padding: 2px 8px; border-radius: 6px; background: var(--paper-2); }
+.wine__price { text-align: right; white-space: nowrap; font-family: var(--font-title); font-weight: 700; }
+.wine__price small { display: block; font-family: var(--font-body); font-weight: 500; font-size: .72rem; color: var(--soft); }
+.wine__price .glass { margin-top: 6px; color: var(--wine); }
+.cave__legend { margin: 36px 0 0; font-size: .9rem; color: var(--soft); line-height: 1.8; }
+.cave__legend strong { color: var(--ink); }
+
+/* ---------- Pages de texte ---------- */
+.prose { max-width: 760px; margin: 0 auto; }
+.prose h2 { font-size: 1.5rem; margin-top: 1.6em; }
+.prose ul { padding-left: 1.2em; }
+.libro-page iframe { width: 100%; height: 820px; border: 0; display: block; background: #fff; border-radius: 4px; }
+
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
