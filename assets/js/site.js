@@ -18,6 +18,18 @@
     });
   }
 
+
+  /* Offres datées : un élément data-jusqua="AAAA-MM-JJTHH:MM:SS-05:00" disparaît à cette date;
+     une section dont toutes les offres ont disparu disparaît aussi. */
+  var now = Date.now();
+  document.querySelectorAll("[data-jusqua]").forEach(function (el) {
+    var t = Date.parse(el.getAttribute("data-jusqua"));
+    if (!isNaN(t) && now >= t) el.remove();
+  });
+  document.querySelectorAll(".fetes").forEach(function (sec) {
+    if (!sec.querySelector(".fete")) sec.remove();
+  });
+
   /* Liens Carte cadeau */
   document.querySelectorAll("[data-carte-cadeau]").forEach(function (a) { if (C.carteCadeau) a.href = C.carteCadeau; });
 

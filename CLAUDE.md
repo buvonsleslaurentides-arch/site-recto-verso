@@ -58,6 +58,16 @@ la section Pour emporter (`.takeout`) : titre, date, courte description, bouton.
 section quand l'événement est passé. Si l'événement a une billetterie Libro, mettre le lien
 Libro fourni sur le bouton.
 
+## Offres datées (ex. menus des Fêtes)
+
+Un élément qui porte `data-jusqua="AAAA-MM-JJTHH:MM:SS-05:00"` disparaît tout seul du site à cette
+date et heure (heure de l'Est). La section `.fetes` de l'accueil disparaît quand elle n'a plus
+aucune carte. Les boutons « Commander » mènent à la boutique Square
+(`recto-verso-restaurant-traiteur-emporter.square.site/s/order?item=<identifiant de l'article>`).
+Une fois la période passée, retirer la section du code et les photos `fetes-*`.
+Le masquage sur le site ne retire pas l'article de la boutique Square : il faut aussi le retirer
+du canal en ligne ou mettre son stock à 0 dans Square.
+
 ## Règles
 
 - Ne jamais inventer de prix, d'heures, de plats, d'avis ou de distinctions : demander si
