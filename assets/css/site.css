@@ -308,3 +308,13 @@ body.no-scroll { overflow: hidden; }
   .artisans__groupe:last-child .artisans__liste { columns: 2; }
 }
 @media (max-width: 420px) { .artisans__liste { column-gap: 18px; font-size: .95rem; } }
+
+/* Accordéon des amis et collaborateurs */
+.artisans-accordeon { text-align: center; }
+.artisans-accordeon > summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 10px; }
+.artisans-accordeon > summary::-webkit-details-marker { display: none; }
+.artisans-accordeon > summary::after { content: "+"; font-size: 1.3em; line-height: 1; }
+.artisans-accordeon[open] > summary::after { content: "–"; }
+.artisans-accordeon[open] > summary { margin-bottom: 40px; }
+.artisans-accordeon .artisans { text-align: left; }
+#artisans .section-head { margin-bottom: 28px; }

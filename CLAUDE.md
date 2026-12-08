@@ -84,6 +84,6 @@ du canal en ligne ou mettre son stock à 0 dans Square.
 
 ## Amis et collaborateurs (fournisseurs et partenaires)
 
-Section `#artisans` de l'accueil, entre le chef et les avis. Deux listes : « À la cuisine » et
+Section `#artisans` de l'accueil, entre le chef et les avis. La liste est cachée dans un accordéon (`<details>`) qui s'ouvre avec le bouton « Voir nos amis et collaborateurs ». Deux listes : « À la cuisine » et
 « Vignobles et microbrasseries ». Pour ajouter ou retirer un nom, ajouter ou retirer une ligne
 `<li>` dans la bonne liste de `index.html`.
