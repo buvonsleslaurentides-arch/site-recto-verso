@@ -1,0 +1,10 @@
+// Configuration du Worker Cloudflare : sert le site statique et la page 404 personnalisée.
+{
+  "name": "site-recto-verso",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}

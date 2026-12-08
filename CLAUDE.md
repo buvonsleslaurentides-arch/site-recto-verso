@@ -29,6 +29,8 @@ dictées. Écrire en français québécois, ton chaleureux et simple, comme le r
 | Couleurs, polices, mise en page | `assets/css/site.css` (section « Réglages » en haut) |
 | Photos | `photos/` |
 | Redirections des anciennes adresses | `_redirects` |
+| Réglages Cloudflare (page 404) | `wrangler.jsonc` |
+| Pages pour Google | `sitemap.xml`, `robots.txt` (ajouter toute nouvelle page au sitemap) |
 
 **Attention :** l'en-tête, le menu de navigation, l'infolettre, le pied de page (heures, adresse)
 et la fenêtre de réservation sont répétés dans chaque page HTML. Un changement d'heures,
@@ -46,10 +48,10 @@ héros et dans la section Nous joindre de l'accueil.
    (description courte de la photo, en français).
 4. Garder les anciennes photos tant qu'aucune page ne les utilise plus, puis les retirer.
 
-Emplacements des photos sur l'accueil : héros (`plat-3.jpg`), présentation (`plat-1.jpg`,
+Emplacements des photos sur l'accueil : héros (`petoncles.jpg` sur ordinateur, `petoncles-mobile.jpg` sur cellulaire, dans une balise `<picture>`), présentation (`plat-1.jpg`,
 `huitres.jpg`), tuiles À boire (`cocktail.jpg`) et Carte des vins (`cave.jpg`),
 chef (`chef-truite.jpg`), Nous joindre (`facade.jpg`). Non utilisées pour l'instant :
-`bruno.jpg`, `plat-2.jpg`.
+`bruno.jpg`, `plat-2.jpg`. `plat-3.jpg` sert seulement d'image de partage (Facebook, etc.) des autres pages.
 
 ## Ajouter un événement ou une annonce
 

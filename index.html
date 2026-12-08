@@ -8,14 +8,18 @@
 <meta name="claude:search" content="Site web d’un restaurant de cuisine saisonnière dans une maison ancestrale : menu du moment, carte à boire, carte des vins, réservation en ligne et infolettre. Pages sur fond crème avec accents bordeaux et grandes photos de plats.">
 <meta property="og:title" content="Recto Verso — Restaurant à Sainte-Adèle | Cuisine artualisée">
 <meta property="og:description" content="Restaurant de cuisine créative et saisonnière dans une maison ancestrale de Sainte-Adèle, depuis 2005. Menu découverte, cave à vins d’importation privée, réservation en ligne.">
-<meta property="og:image" content="https://rectoverso.ca/photos/plat-3.jpg">
+<meta property="og:image" content="https://rectoverso.ca/photos/petoncles.jpg">
 <meta property="og:type" content="website">
+<link rel="canonical" href="https://rectoverso.ca/">
 <meta name="theme-color" content="#7f0e12">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/site.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Recto Verso Restaurant Traiteur","url":"https://rectoverso.ca/","image":"https://rectoverso.ca/photos/petoncles.jpg","telephone":"+1-450-229-9555","email":"info@rectoverso.ca","address":{"@type":"PostalAddress","streetAddress":"814, chemin Pierre-Péladeau","addressLocality":"Sainte-Adèle","addressRegion":"QC","postalCode":"J8B 1Z4","addressCountry":"CA"},"servesCuisine":"Cuisine du marché québécoise","acceptsReservations":"https://rectoverso.ca/reserver/","menu":"https://rectoverso.ca/#menu","sameAs":["https://www.facebook.com/rectoversorestauranttraiteur","https://www.instagram.com/rectoversorestaurant/"]}
+</script>
 </head>
 <body class="page-accueil">
 <a class="skip" href="#contenu">Aller au contenu</a>
@@ -44,7 +48,10 @@
 <main id="contenu">
 
 <section class="hero">
-  <img src="photos/plat-3.jpg" alt="Assiette du Recto Verso devant le feu de la cuisine" fetchpriority="high">
+  <picture>
+    <source media="(max-width: 700px)" srcset="photos/petoncles-mobile.jpg">
+    <img src="photos/petoncles.jpg" alt="Pétoncles poêlés, sauce crémeuse, maïs soufflé et œufs de truite" fetchpriority="high">
+  </picture>
   <div class="wrap">
     <span class="eyebrow">Sainte-Adèle, depuis 2005</span>
     <h1>Tentez l’expérience</h1>
