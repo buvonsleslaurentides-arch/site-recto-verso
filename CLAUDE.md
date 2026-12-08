@@ -71,6 +71,7 @@ du canal en ligne ou mettre son stock à 0 dans Square.
 ## Règles
 
 - Pas de section d'avis clients sur le site : Bruno préfère que les gens les consultent sur Google.
+  Un bouton « Lire nos avis sur Google » est à côté de « Réserver une table » dans Nous joindre.
 - Ne jamais inventer de prix, d'heures, de plats, d'avis ou de distinctions : demander si
   l'information manque.
 - Après une modification, vérifier que la page s'affiche bien sur cellulaire (le site est très
