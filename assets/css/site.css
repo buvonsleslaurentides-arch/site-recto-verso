@@ -325,3 +325,7 @@ body.no-scroll { overflow: hidden; }
 /* Touches de Gamay (rouge du logo) */
 .section-head h2::after { content: ""; display: block; width: 56px; height: 2px; background: var(--gamay); margin: 18px auto 0; }
 .artisans-accordeon > summary::after { color: inherit; }
+
+/* Grande photo sous la présentation */
+.photo-large { margin: clamp(40px, 6vw, 72px) 0 0; }
+.photo-large img { display: block; width: 100%; height: auto; aspect-ratio: 1179 / 725; }
