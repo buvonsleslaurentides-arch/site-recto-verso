@@ -102,7 +102,6 @@
   types.addEventListener("click", function (e) {
     var b = e.target.closest("button"); if (!b) return;
     state.type = b.getAttribute("data-type"); render(); haut();
-    b.scrollIntoView({ block: "nearest", inline: "center" });
   });
   verre.addEventListener("change", function () { state.verre = verre.checked; render(); });
   reset.addEventListener("click", function () {

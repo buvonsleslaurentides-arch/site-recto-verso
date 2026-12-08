@@ -98,7 +98,7 @@ Quicksand (textes), Alex Brush (petits titres décoratifs, classe `.eyebrow` : B
 ## Carte des vins (filtrage)
 
 `assets/js/cave.js` : une barre de recherche (mots dans le nom, la description, le pays, la région,
-les mentions) et une rangée de boutons par type de vin, tirés des sections du Google Sheet
+les mentions) et des boutons par type de vin (sur plusieurs lignes, sans défilement horizontal), tirés des sections du Google Sheet
 (onglet Sections, colonne Ordre). « Au verre seulement » s'affiche seulement si au moins un vin
 a un prix au verre. Après une modification de `cave.js`, augmenter le `?v=` de son lien dans
 `carte-des-vins/index.html`.

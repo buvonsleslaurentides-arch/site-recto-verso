@@ -251,12 +251,12 @@ body.no-scroll { overflow: hidden; }
 .cave__search input::-webkit-search-cancel-button { display: none; }
 .cave__search input:focus { outline: 2px solid var(--wine); outline-offset: 1px; }
 .cave__clear { position: absolute; right: 6px; top: 50%; transform: translateY(-50%); width: 34px; height: 34px; border: 0; border-radius: 50%; background: var(--paper-2); color: var(--ink); font-size: 1.3rem; line-height: 1; cursor: pointer; }
-.cave__types { display: flex; gap: 8px; overflow-x: auto; padding: 12px 0; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
-.cave__types::-webkit-scrollbar { display: none; }
+.cave__types { display: flex; flex-wrap: wrap; gap: 8px; padding: 12px 0; }
 .cave__types button { font: inherit; font-size: .95rem; font-weight: 600; min-height: 40px; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--rule); background: #fff; color: var(--ink); cursor: pointer; white-space: nowrap; display: inline-flex; align-items: center; gap: 6px; flex: 0 0 auto; }
 .cave__types button .n { font-size: .78rem; font-weight: 700; color: var(--soft); }
 .cave__types button[aria-pressed="true"] { background: var(--wine); border-color: var(--wine); color: #fff; }
 .cave__types button[aria-pressed="true"] .n { color: rgba(255,255,255,.8); }
+@media (max-width: 600px) { .cave__types { gap: 6px; } .cave__types button { min-height: 36px; padding: 6px 11px; font-size: .88rem; } }
 .cave__verre { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; margin: 0 0 12px; cursor: pointer; }
 .cave__verre input { width: 20px; height: 20px; accent-color: var(--wine); }
 .cave [hidden] { display: none !important; }
