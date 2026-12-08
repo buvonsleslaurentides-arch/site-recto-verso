@@ -5,6 +5,7 @@
 /pour-emporter                /#pour-emporter     301
 /a-propos                     /#a-propos          301
 /a-propos/*                   /#a-propos          301
+/menu/amis-et-collaborateurs*  /#artisans          301
 /images/Vins.pdf              /carte-des-vins/    301
 /site2026/a-boire/            /a-boire/           301
 /site2026/carte-des-vins/     /carte-des-vins/    301

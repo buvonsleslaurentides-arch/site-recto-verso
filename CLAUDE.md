@@ -20,7 +20,7 @@ dictées. Écrire en français québécois, ton chaleureux et simple, comme le r
 
 | Élément | Fichier |
 | --- | --- |
-| Accueil (héros, présentation, menu, chef, avis, pour emporter, contact) | `index.html` |
+| Accueil (héros, présentation, menu, chef, amis et collaborateurs, avis, pour emporter, contact) | `index.html` |
 | Page À boire | `a-boire/index.html` |
 | Carte des vins | `carte-des-vins/index.html` |
 | Page Réserver (Libro en pleine page) | `reserver/index.html` |
@@ -81,3 +81,9 @@ du canal en ligne ou mettre son stock à 0 dans Square.
 - Après une modification de `assets/css/site.css` ou d'un fichier `assets/js/`, augmenter le numéro
   `?v=` dans les liens vers ce fichier, dans **toutes** les pages HTML (sinon les navigateurs gardent
   l'ancienne version en mémoire jusqu'à une heure).
+
+## Amis et collaborateurs (fournisseurs et partenaires)
+
+Section `#artisans` de l'accueil, entre le chef et les avis. Deux listes : « À la cuisine » et
+« Vignobles et microbrasseries ». Pour ajouter ou retirer un nom, ajouter ou retirer une ligne
+`<li>` dans la bonne liste de `index.html`.
