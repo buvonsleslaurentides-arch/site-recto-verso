@@ -5,15 +5,17 @@
 
 /* ---------- Réglages ---------- */
 :root {
-  --paper: #fbf6ec;
+  --paper: #fdfaf0;      /* Farine */
   --paper-2: #f3ead9;
-  --ink: #2a1f1a;
+  --ink: #222526;        /* Ardoise */
   --soft: #6f6157;
   --rule: #e2d5c1;
   --wine: #7f0e12;
   --wine-2: #9b1d22;
+  --gamay: #d1121d;      /* Gamay, rouge du logo */
+  --font-script: "Alex Brush", cursive;
   --gold: #b79765;
-  --night: #221915;
+  --night: #222526;      /* Ardoise */
   --night-soft: #c9bba9;
   --font-title: "Josefin Sans", "Futura", sans-serif;
   --font-body: "Quicksand", "Helvetica Neue", Arial, sans-serif;
@@ -27,13 +29,13 @@ html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 12px)
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font-body); font-size: 17px; line-height: 1.6; font-weight: 500; }
 img { max-width: 100%; height: auto; display: block; }
 a { color: var(--wine); text-underline-offset: 3px; }
-a:hover { color: var(--wine-2); }
+a:hover { color: var(--gamay); }
 h1, h2, h3, h4 { font-family: var(--font-title); font-weight: 700; line-height: 1.15; margin: 0 0 .5em; letter-spacing: .01em; }
 h1 { font-size: clamp(2.4rem, 6vw, 4.4rem); }
 h2 { font-size: clamp(1.9rem, 4vw, 2.8rem); }
 h3 { font-size: 1.35rem; }
 p { margin: 0 0 1em; }
-:focus-visible { outline: 2px solid var(--wine); outline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--gamay); outline-offset: 3px; }
 .wrap { width: min(100% - 40px, var(--wrap)); margin-inline: auto; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
 .skip { position: absolute; left: -999px; top: 8px; background: var(--wine); color: #fff; padding: 8px 14px; z-index: 200; }
@@ -41,9 +43,9 @@ p { margin: 0 0 1em; }
 
 /* ---------- Boutons ---------- */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; padding: 12px 24px; border-radius: 999px; border: 2px solid var(--wine); background: var(--wine); color: #fff; font-family: var(--font-title); font-size: 1rem; font-weight: 700; letter-spacing: .03em; text-decoration: none; cursor: pointer; transition: background .2s, color .2s, border-color .2s; }
-.btn:hover { background: var(--wine-2); border-color: var(--wine-2); color: #fff; }
+.btn:hover { background: var(--gamay); border-color: var(--gamay); color: #fff; }
 .btn--ghost { background: transparent; color: var(--wine); }
-.btn--ghost:hover { background: var(--wine); color: #fff; }
+.btn--ghost:hover { background: var(--gamay); border-color: var(--gamay); color: #fff; }
 .btn--light { background: var(--paper); border-color: var(--paper); color: var(--wine); }
 .btn--light:hover { background: transparent; color: var(--paper); border-color: var(--paper); }
 .btn--line-light { background: transparent; border-color: rgba(255,255,255,.8); color: #fff; }
@@ -57,7 +59,7 @@ p { margin: 0 0 1em; }
 .nav { margin-left: auto; }
 .nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 26px; }
 .nav a { color: var(--ink); text-decoration: none; font-family: var(--font-title); font-weight: 700; font-size: .98rem; padding: 6px 0; border-bottom: 2px solid transparent; }
-.nav a:hover, .nav a[aria-current="page"] { color: var(--wine); border-color: var(--gold); }
+.nav a:hover, .nav a[aria-current="page"] { color: var(--gamay); border-color: var(--gamay); }
 .header-cta { display: flex; gap: 10px; }
 .header-cta .btn { min-height: 42px; padding: 9px 18px; font-size: .92rem; }
 .menu-toggle { display: none; margin-left: auto; width: 46px; height: 46px; border: 0; background: transparent; cursor: pointer; color: var(--ink); }
@@ -87,11 +89,11 @@ p { margin: 0 0 1em; }
 .hero { position: relative; min-height: min(86vh, 760px); display: grid; align-items: end; color: #fff; overflow: hidden; background: var(--night); }
 .hero > img, .hero > picture > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%; }
 .hero > picture > img { object-position: center; }
-.hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(20,12,9,.62) 0%, rgba(20,12,9,.25) 40%, rgba(20,12,9,0) 62%), linear-gradient(180deg, rgba(20,12,9,0) 45%, rgba(20,12,9,.6) 100%); }
+.hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(34,37,38,.62) 0%, rgba(34,37,38,.25) 40%, rgba(34,37,38,0) 62%), linear-gradient(180deg, rgba(34,37,38,0) 45%, rgba(34,37,38,.6) 100%); }
 @media (max-width: 700px) {
-  .hero::after { background: linear-gradient(180deg, rgba(20,12,9,0) 22%, rgba(20,12,9,.5) 45%, rgba(20,12,9,.82) 100%); }
+  .hero::after { background: linear-gradient(180deg, rgba(34,37,38,0) 22%, rgba(34,37,38,.5) 45%, rgba(34,37,38,.82) 100%); }
 }
-.hero h1, .hero p, .hero .eyebrow { text-shadow: 0 1px 14px rgba(20,12,9,.45); }
+.hero h1, .hero p, .hero .eyebrow { text-shadow: 0 1px 14px rgba(34,37,38,.45); }
 .hero .wrap { position: relative; z-index: 1; padding: 120px 0 72px; }
 .hero h1 { max-width: 13ch; margin-bottom: .3em; }
 .hero .eyebrow { color: #e9d3a8; }
@@ -114,7 +116,7 @@ p { margin: 0 0 1em; }
 .section-head { max-width: 680px; margin: 0 auto 48px; text-align: center; }
 .section-head p { color: var(--soft); font-size: 1.1rem; }
 .section--night .section-head p { color: var(--night-soft); }
-.eyebrow { display: block; font-family: var(--font-title); color: var(--gold); font-weight: 700; font-size: 1rem; margin-bottom: 10px; }
+.eyebrow { display: block; font-family: var(--font-script); color: var(--gold); font-weight: 400; font-size: 1.85rem; line-height: 1.1; margin-bottom: 6px; }
 
 .split { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(32px, 6vw, 90px); align-items: center; }
 .split--rev > :first-child { order: 2; }
@@ -133,7 +135,7 @@ p { margin: 0 0 1em; }
 .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
 .tile { position: relative; min-height: 440px; display: flex; align-items: flex-end; color: #fff; text-decoration: none; border-radius: 4px; overflow: hidden; background: var(--night); }
 .tile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
-.tile::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 35%, rgba(20,12,9,.85)); }
+.tile::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 35%, rgba(34,37,38,.85)); }
 .tile .tile-body { position: relative; z-index: 1; padding: 30px; }
 .tile h3 { font-size: clamp(1.6rem, 3vw, 2.1rem); color: #fff; margin-bottom: .25em; }
 .tile p { margin: 0 0 16px; color: #efe4d4; max-width: 36ch; }
@@ -206,7 +208,7 @@ p { margin: 0 0 1em; }
 /* ---------- Fenêtre de réservation Libro ---------- */
 .booking { position: fixed; inset: 0; z-index: 300; display: flex; align-items: center; justify-content: center; }
 .booking[hidden] { display: none; }
-.booking__backdrop { position: absolute; inset: 0; background: rgba(20,12,9,.65); }
+.booking__backdrop { position: absolute; inset: 0; background: rgba(34,37,38,.65); }
 .booking__panel { position: relative; width: min(560px, 100%); height: min(820px, 92vh); background: #fff; color: var(--ink); border-radius: 12px; display: flex; flex-direction: column; overflow: hidden; box-shadow: 0 24px 60px rgba(0,0,0,.35); }
 .booking__head { display: flex; align-items: center; justify-content: space-between; padding: 12px 18px; border-bottom: 1px solid var(--rule); }
 .booking__head h2 { margin: 0; font-size: 1.2rem; }
@@ -318,3 +320,7 @@ body.no-scroll { overflow: hidden; }
 .artisans-accordeon[open] > summary { margin-bottom: 40px; }
 .artisans-accordeon .artisans { text-align: left; }
 #artisans .section-head { margin-bottom: 28px; }
+
+/* Touches de Gamay (rouge du logo) */
+.section-head h2::after { content: ""; display: block; width: 56px; height: 2px; background: var(--gamay); margin: 18px auto 0; }
+.artisans-accordeon > summary::after { color: inherit; }

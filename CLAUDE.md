@@ -87,3 +87,10 @@ du canal en ligne ou mettre son stock à 0 dans Square.
 Section `#artisans` de l'accueil, entre le chef et les avis. La liste est cachée dans un accordéon (`<details>`) qui s'ouvre avec le bouton « Voir nos amis et collaborateurs ». Deux listes : « À la cuisine » et
 « Vignobles et microbrasseries ». Pour ajouter ou retirer un nom, ajouter ou retirer une ligne
 `<li>` dans la bonne liste de `index.html`.
+
+## Normes graphiques
+
+Couleurs officielles (dans `:root` de `assets/css/site.css`) : Farine #FDFAF0 (fond), Ardoise #222526
+(texte et sections foncées), Bordeaux #7F0E12 (boutons), Gamay #D1121D (rouge du logo : survol,
+petits filets sous les titres), Champagne #B79765 (petits titres). Polices : Josefin Sans (titres),
+Quicksand (textes), Alex Brush (petits titres décoratifs, classe `.eyebrow`).
