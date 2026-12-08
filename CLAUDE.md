@@ -94,3 +94,11 @@ Couleurs officielles (dans `:root` de `assets/css/site.css`) : Farine #FDFAF0 (f
 (texte et sections foncées), Bordeaux #7F0E12 (boutons), Gamay #D1121D (rouge du logo : survol,
 petits filets sous les titres), Champagne #B79765 (petits titres sur fond foncé). Polices : Josefin Sans (titres),
 Quicksand (textes), Alex Brush (petits titres décoratifs, classe `.eyebrow` : Bordeaux sur fond clair, Champagne sur fond foncé).
+
+## Carte des vins (filtrage)
+
+`assets/js/cave.js` : une barre de recherche (mots dans le nom, la description, le pays, la région,
+les mentions) et une rangée de boutons par type de vin, tirés des sections du Google Sheet
+(onglet Sections, colonne Ordre). « Au verre seulement » s'affiche seulement si au moins un vin
+a un prix au verre. Après une modification de `cave.js`, augmenter le `?v=` de son lien dans
+`carte-des-vins/index.html`.

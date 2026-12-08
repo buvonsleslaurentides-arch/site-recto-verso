@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Josefin+Sans:wght@600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/site.css?v=11">
+<link rel="stylesheet" href="../assets/css/site.css?v=12">
 </head>
 <body class="page-carte-des-vins">
 <a class="skip" href="#contenu">Aller au contenu</a>
@@ -54,15 +54,14 @@
   <div class="wrap">
     <div id="cave" class="cave">
       <div class="cave__bar">
-        <label class="cave__search"><span class="sr-only">Rechercher un vin</span><input type="search" placeholder="Un vin, un cépage, un pays…" autocomplete="off"></label>
-        <div class="cave__filters" role="group" aria-label="Filtres">
-          <button type="button" data-filter="verre" aria-pressed="false" hidden>Au verre</button>
-          <button type="button" data-filter="nature" aria-pressed="false">Nature</button>
-          <button type="button" data-filter="canada" aria-pressed="false">Canada</button>
+        <div class="cave__search">
+          <label><span class="sr-only">Rechercher un vin</span><input type="search" placeholder="Chercher : un cépage, un pays, un producteur…" autocomplete="off" enterkeyhint="search"></label>
+          <button type="button" class="cave__clear" aria-label="Effacer la recherche" hidden>×</button>
         </div>
-        <nav class="cave__nav" aria-label="Sections de la carte des vins"></nav>
+        <div class="cave__types" role="group" aria-label="Type de vin"></div>
+        <label class="cave__verre" hidden><input type="checkbox"> Au verre seulement</label>
       </div>
-      <p class="cave__count" aria-live="polite"></p>
+      <div class="cave__status"><p class="cave__count" aria-live="polite"></p><button type="button" class="cave__reset" hidden>Tout afficher</button></div>
       <div class="cave__list"><p class="carte__status">Chargement de la carte des vins…</p></div>
     </div>
   </div>
@@ -118,7 +117,7 @@
 
 <script src="../assets/js/config.js" defer></script>
 <script src="../assets/js/sheets.js" defer></script>
-<script src="../assets/js/cave.js" defer></script>
+<script src="../assets/js/cave.js?v=2" defer></script>
 <script src="../assets/js/site.js" defer></script>
 </body>
 </html>

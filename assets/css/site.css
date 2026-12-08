@@ -246,16 +246,23 @@ body.no-scroll { overflow: hidden; }
 /* ---------- Carte des vins (cave) ---------- */
 .cave { max-width: 760px; margin: 0 auto; }
 .cave__bar { position: sticky; top: var(--header-h); z-index: 20; background: var(--paper); padding: 14px 0 0; border-bottom: 1px solid var(--rule); }
-.cave__search input { width: 100%; font: inherit; font-size: 16px; padding: 12px 16px; border: 1px solid var(--rule); border-radius: 10px; background: #fff; color: var(--ink); }
-.cave__filters { display: flex; gap: 8px; margin: 10px 0 0; flex-wrap: wrap; }
-.cave button, .cave__nav a { font: inherit; font-size: .95rem; font-weight: 600; min-height: 40px; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--rule); background: #fff; color: var(--ink); cursor: pointer; text-decoration: none; white-space: nowrap; display: inline-flex; align-items: center; }
-.cave button[aria-pressed="true"] { background: var(--wine); border-color: var(--wine); color: #fff; }
+.cave__search { position: relative; }
+.cave__search input { width: 100%; font: inherit; font-size: 16px; padding: 12px 44px 12px 16px; border: 1px solid var(--rule); border-radius: 10px; background: #fff; color: var(--ink); }
+.cave__search input::-webkit-search-cancel-button { display: none; }
+.cave__search input:focus { outline: 2px solid var(--wine); outline-offset: 1px; }
+.cave__clear { position: absolute; right: 6px; top: 50%; transform: translateY(-50%); width: 34px; height: 34px; border: 0; border-radius: 50%; background: var(--paper-2); color: var(--ink); font-size: 1.3rem; line-height: 1; cursor: pointer; }
+.cave__types { display: flex; gap: 8px; overflow-x: auto; padding: 12px 0; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.cave__types::-webkit-scrollbar { display: none; }
+.cave__types button { font: inherit; font-size: .95rem; font-weight: 600; min-height: 40px; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--rule); background: #fff; color: var(--ink); cursor: pointer; white-space: nowrap; display: inline-flex; align-items: center; gap: 6px; flex: 0 0 auto; }
+.cave__types button .n { font-size: .78rem; font-weight: 700; color: var(--soft); }
+.cave__types button[aria-pressed="true"] { background: var(--wine); border-color: var(--wine); color: #fff; }
+.cave__types button[aria-pressed="true"] .n { color: rgba(255,255,255,.8); }
+.cave__verre { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; margin: 0 0 12px; cursor: pointer; }
+.cave__verre input { width: 20px; height: 20px; accent-color: var(--wine); }
 .cave [hidden] { display: none !important; }
-.cave__nav { display: flex; gap: 8px; overflow-x: auto; padding: 10px 0 12px; scrollbar-width: none; }
-.cave__nav::-webkit-scrollbar { display: none; }
-.cave__nav a { background: var(--paper-2); border-color: transparent; }
-.cave__count { margin: 14px 0 0; font-size: .9rem; color: var(--soft); }
-.cave__sec { scroll-margin-top: calc(var(--header-h) + var(--bar-h, 150px) + 8px); }
+.cave__status { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 14px 0 0; }
+.cave__reset { font: inherit; font-size: .9rem; font-weight: 700; color: var(--wine); background: none; border: 0; padding: 6px 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.cave__count { margin: 0; font-size: .9rem; color: var(--soft); }
 .cave__sec > h2 { font-size: 1.8rem; margin: 40px 0 6px; color: var(--wine); }
 .cave__intro { margin: 0 0 8px; color: var(--soft); font-style: italic; }
 .cave__pays { font-size: 1.15rem; margin: 28px 0 2px; padding-bottom: 6px; border-bottom: 2px solid var(--ink); }
