@@ -20,7 +20,7 @@ dictées. Écrire en français québécois, ton chaleureux et simple, comme le r
 
 | Élément | Fichier |
 | --- | --- |
-| Accueil (héros, présentation, menu, chef, amis et collaborateurs, avis, pour emporter, contact) | `index.html` |
+| Accueil (héros, présentation, menu, chef, amis et collaborateurs, pour emporter, contact) | `index.html` |
 | Page À boire | `a-boire/index.html` |
 | Carte des vins | `carte-des-vins/index.html` |
 | Page Réserver (Libro en pleine page) | `reserver/index.html` |
@@ -70,6 +70,7 @@ du canal en ligne ou mettre son stock à 0 dans Square.
 
 ## Règles
 
+- Pas de section d'avis clients sur le site : Bruno préfère que les gens les consultent sur Google.
 - Ne jamais inventer de prix, d'heures, de plats, d'avis ou de distinctions : demander si
   l'information manque.
 - Après une modification, vérifier que la page s'affiche bien sur cellulaire (le site est très
@@ -82,7 +83,7 @@ du canal en ligne ou mettre son stock à 0 dans Square.
 
 ## Amis et collaborateurs (fournisseurs et partenaires)
 
-Section `#artisans` de l'accueil, entre le chef et les avis. La liste est cachée dans un accordéon (`<details>`) qui s'ouvre avec le bouton « Voir nos amis et collaborateurs ». Deux listes : « À la cuisine » et
+Section `#artisans` de l'accueil, entre le chef et Pour emporter. La liste est cachée dans un accordéon (`<details>`) qui s'ouvre avec le bouton « Voir nos amis et collaborateurs ». Deux listes : « À la cuisine » et
 « Vignobles et microbrasseries ». Pour ajouter ou retirer un nom, ajouter ou retirer une ligne
 `<li>` dans la bonne liste de `index.html`.
 
