@@ -35,8 +35,7 @@ dictées. Écrire en français québécois, ton chaleureux et simple, comme le r
 **Attention :** l'en-tête, le menu de navigation, l'infolettre, le pied de page (heures, adresse)
 et la fenêtre de réservation sont répétés dans chaque page HTML. Un changement d'heures,
 d'adresse ou de menu de navigation se fait dans **toutes** les pages (`index.html`, `404.html`
-et les `index.html` de chaque dossier). Les heures apparaissent aussi dans le bandeau sous le
-héros et dans la section Nous joindre de l'accueil.
+et les `index.html` de chaque dossier). Les heures apparaissent aussi dans la section Nous joindre de l'accueil.
 
 ## Changer une photo
 
@@ -55,7 +54,7 @@ chef (`chef-truite.jpg`), Nous joindre (`facade.jpg`). Non utilisées pour l'ins
 
 ## Ajouter un événement ou une annonce
 
-Ajouter une section sur l'accueil juste après le bandeau d'infos (`.infobar`), sur le modèle de
+Ajouter une section sur l'accueil juste après le héros (photo du haut), sur le modèle de
 la section Pour emporter (`.takeout`) : titre, date, courte description, bouton. Retirer la
 section quand l'événement est passé. Si l'événement a une billetterie Libro, mettre le lien
 Libro fourni sur le bouton.
