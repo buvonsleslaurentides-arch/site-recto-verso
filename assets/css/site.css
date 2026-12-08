@@ -116,7 +116,8 @@ p { margin: 0 0 1em; }
 .section-head { max-width: 680px; margin: 0 auto 48px; text-align: center; }
 .section-head p { color: var(--soft); font-size: 1.1rem; }
 .section--night .section-head p { color: var(--night-soft); }
-.eyebrow { display: block; font-family: var(--font-script); color: var(--gold); font-weight: 400; font-size: 1.85rem; line-height: 1.1; margin-bottom: 6px; }
+.eyebrow { display: block; font-family: var(--font-script); color: var(--wine); font-weight: 400; font-size: 2.1rem; line-height: 1.1; margin-bottom: 6px; }
+.section--night .eyebrow, .tile .eyebrow, .news .eyebrow { color: var(--gold); }
 
 .split { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(32px, 6vw, 90px); align-items: center; }
 .split--rev > :first-child { order: 2; }

@@ -92,5 +92,5 @@ Section `#artisans` de l'accueil, entre le chef et les avis. La liste est caché
 
 Couleurs officielles (dans `:root` de `assets/css/site.css`) : Farine #FDFAF0 (fond), Ardoise #222526
 (texte et sections foncées), Bordeaux #7F0E12 (boutons), Gamay #D1121D (rouge du logo : survol,
-petits filets sous les titres), Champagne #B79765 (petits titres). Polices : Josefin Sans (titres),
-Quicksand (textes), Alex Brush (petits titres décoratifs, classe `.eyebrow`).
+petits filets sous les titres), Champagne #B79765 (petits titres sur fond foncé). Polices : Josefin Sans (titres),
+Quicksand (textes), Alex Brush (petits titres décoratifs, classe `.eyebrow` : Bordeaux sur fond clair, Champagne sur fond foncé).
