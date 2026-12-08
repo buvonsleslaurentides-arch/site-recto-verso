@@ -48,7 +48,7 @@ et les `index.html` de chaque dossier). Les heures apparaissent aussi dans la se
 4. Garder les anciennes photos tant qu'aucune page ne les utilise plus, puis les retirer.
 
 Emplacements des photos sur l'accueil : héros (`petoncles.jpg` sur ordinateur, `petoncles-mobile.jpg` sur cellulaire, dans une balise `<picture>`), présentation (grande photo `table-partage.jpg` sous le bouton « Découvrir le menu »), tuiles À boire (`cocktail.jpg`) et Carte des vins (`cave.jpg`),
-chef (`chef-truite.jpg`), Nous joindre (`facade.jpg`). Non utilisées pour l'instant :
+chef (`chef-truite.jpg`, et la photo d'équipe `equipe.jpg` sous les distinctions), Nous joindre (`facade.jpg`). Non utilisées pour l'instant :
 `bruno.jpg`, `plat-1.jpg`, `plat-2.jpg`, `huitres.jpg`. `plat-3.jpg` sert seulement d'image de partage (Facebook, etc.) des autres pages.
 
 ## Ajouter un événement ou une annonce

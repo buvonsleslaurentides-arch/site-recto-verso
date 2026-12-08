@@ -337,3 +337,8 @@ body.no-scroll { overflow: hidden; }
 
 /* Boutons de Nous joindre : Réserver + avis Google */
 .contact-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+
+/* Photo d'équipe (section À propos) */
+.equipe { max-width: 760px; margin: clamp(40px, 6vw, 64px) auto 0; text-align: center; }
+.equipe img { display: block; width: 100%; height: auto; border-radius: 4px; }
+.equipe figcaption { font-family: var(--font-script); color: var(--wine); font-size: 1.9rem; margin-top: 10px; }
