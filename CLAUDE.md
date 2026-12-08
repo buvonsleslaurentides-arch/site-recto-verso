@@ -78,3 +78,6 @@ du canal en ligne ou mettre son stock à 0 dans Square.
   consulté sur téléphone, surtout la carte des vins, en salle).
 - Message de commit court et en français, qui dit ce qui a changé
   (ex. « Photos d'hiver sur l'accueil »).
+- Après une modification de `assets/css/site.css` ou d'un fichier `assets/js/`, augmenter le numéro
+  `?v=` dans les liens vers ce fichier, dans **toutes** les pages HTML (sinon les navigateurs gardent
+  l'ancienne version en mémoire jusqu'à une heure).
