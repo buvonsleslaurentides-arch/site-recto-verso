@@ -5,7 +5,9 @@
   document.querySelectorAll("[data-carte]").forEach(function (root) {
     var cfg = C.sheets[root.getAttribute("data-carte")];
     if (!cfg) return;
-    root.innerHTML = '<p class="carte__status">Chargement…</p>';
+    // Si le serveur a déjà inséré la carte (data-prerendu), on la garde affichée pendant la mise à jour.
+    var prerendu = root.hasAttribute("data-prerendu") && root.children.length;
+    if (!prerendu) root.innerHTML = '<p class="carte__status">Chargement…</p>';
 
     S.load(cfg.base, cfg.gid).then(function (d) {
       var items = d.menu.filter(function (m) { return S.yes(m.afficher) && m.nom; });
@@ -43,6 +45,7 @@
       root.innerHTML = html || '<p class="carte__status">La carte est en préparation. Appelez-nous au ' + C.telephone + ".</p>";
     }).catch(function (e) {
       console.error("Carte Recto Verso :", e);
+      if (prerendu) return;
       root.innerHTML = '<p class="carte__status">La carte ne s’affiche pas pour le moment. Appelez-nous au ' + C.telephone + ".</p>";
     });
   });

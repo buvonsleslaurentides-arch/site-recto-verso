@@ -3,3 +3,7 @@
 wrangler.jsonc
 CLAUDE.md
 LISEZMOI.md
+worker
+node_modules
+.wrangler
+.dev.vars

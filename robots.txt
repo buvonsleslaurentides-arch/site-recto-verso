@@ -1,3 +1,4 @@
+# Bienvenue aux moteurs de recherche et aux assistants IA (Google, Bing, ChatGPT, Claude, Perplexity…)
 User-agent: *
 Allow: /
 

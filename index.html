@@ -10,6 +10,10 @@
 <meta property="og:description" content="Restaurant de cuisine créative et saisonnière dans une maison ancestrale de Sainte-Adèle, depuis 2005. Menu découverte, cave à vins d’importation privée, réservation en ligne.">
 <meta property="og:image" content="https://rectoverso.ca/photos/petoncles.jpg">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://rectoverso.ca/">
+<meta property="og:site_name" content="Recto Verso">
+<meta property="og:locale" content="fr_CA">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://rectoverso.ca/">
 <meta name="theme-color" content="#7f0e12">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -18,7 +22,97 @@
 <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Josefin+Sans:wght@600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/site.css?v=13">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Restaurant","name":"Recto Verso Restaurant Traiteur","url":"https://rectoverso.ca/","image":"https://rectoverso.ca/photos/petoncles.jpg","telephone":"+1-450-229-9555","email":"info@rectoverso.ca","address":{"@type":"PostalAddress","streetAddress":"814, chemin Pierre-Péladeau","addressLocality":"Sainte-Adèle","addressRegion":"QC","postalCode":"J8B 1Z4","addressCountry":"CA"},"servesCuisine":"Cuisine du marché québécoise","acceptsReservations":"https://rectoverso.ca/reserver/","menu":"https://rectoverso.ca/#menu","sameAs":["https://www.facebook.com/rectoversorestauranttraiteur","https://www.instagram.com/rectoversorestaurant/"]}
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Restaurant",
+   "@id": "https://rectoverso.ca/#restaurant",
+   "name": "Recto Verso Restaurant Traiteur",
+   "alternateName": [
+    "Recto Verso",
+    "Recto-Verso",
+    "Restaurant Recto Verso"
+   ],
+   "description": "Restaurant de cuisine créative et saisonnière dans une maison ancestrale de Sainte-Adèle, dans les Laurentides, depuis 2005. Menu découverte en sept services, plats à la carte, accords mets et vins, cocktails boréals, cave de plus de 200 vins (surtout d’importation privée), service de traiteur et menus pour emporter. Produits des Laurentides et du Québec.",
+   "url": "https://rectoverso.ca/",
+   "logo": "https://rectoverso.ca/photos/logo.png",
+   "image": [
+    "https://rectoverso.ca/photos/petoncles.jpg",
+    "https://rectoverso.ca/photos/table-partage.jpg",
+    "https://rectoverso.ca/photos/facade.jpg"
+   ],
+   "telephone": "+1-450-229-9555",
+   "email": "info@rectoverso.ca",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "814, chemin Pierre-Péladeau",
+    "addressLocality": "Sainte-Adèle",
+    "addressRegion": "QC",
+    "postalCode": "J8B 1Z4",
+    "addressCountry": "CA"
+   },
+   "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJkRMgKpQ5z0wROEie40zyd_w",
+   "servesCuisine": [
+    "Cuisine québécoise",
+    "Cuisine du marché",
+    "Cuisine saisonnière"
+   ],
+   "priceRange": "$$$",
+   "foundingDate": "2005",
+   "founder": {
+    "@id": "https://rectoverso.ca/#bruno-leger"
+   },
+   "award": "Finaliste, Prix Restaurateur Aliments du Québec",
+   "acceptsReservations": "https://rectoverso.ca/reserver/",
+   "hasMenu": [
+    "https://rectoverso.ca/#menu",
+    "https://rectoverso.ca/a-boire/",
+    "https://rectoverso.ca/carte-des-vins/"
+   ],
+   "potentialAction": {
+    "@type": "ReserveAction",
+    "target": {
+     "@type": "EntryPoint",
+     "urlTemplate": "https://rectoverso.ca/reserver/",
+     "inLanguage": "fr-CA",
+     "actionPlatform": [
+      "http://schema.org/DesktopWebPlatform",
+      "http://schema.org/MobileWebPlatform"
+     ]
+    },
+    "result": {
+     "@type": "FoodEstablishmentReservation",
+     "name": "Réserver une table"
+    }
+   },
+   "sameAs": [
+    "https://www.facebook.com/rectoversorestauranttraiteur",
+    "https://www.instagram.com/rectoversorestaurant/"
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://rectoverso.ca/#bruno-leger",
+   "name": "Bruno Léger",
+   "jobTitle": "Chef propriétaire",
+   "worksFor": {
+    "@id": "https://rectoverso.ca/#restaurant"
+   },
+   "image": "https://rectoverso.ca/photos/chef-truite.jpg"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://rectoverso.ca/#site",
+   "url": "https://rectoverso.ca/",
+   "name": "Recto Verso",
+   "inLanguage": "fr-CA",
+   "publisher": {
+    "@id": "https://rectoverso.ca/#restaurant"
+   }
+  }
+ ]
+}
 </script>
 </head>
 <body class="page-accueil">
@@ -365,7 +459,7 @@
 
 <script src="assets/js/config.js" defer></script>
 <script src="assets/js/sheets.js" defer></script>
-<script src="assets/js/carte.js" defer></script>
+<script src="assets/js/carte.js?v=2" defer></script>
 <script src="assets/js/site.js" defer></script>
 </body>
 </html>

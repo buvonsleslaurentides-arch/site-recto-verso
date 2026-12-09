@@ -1,9 +1,13 @@
 // Configuration du Worker Cloudflare : sert le site statique et la page 404 personnalisée.
+// worker/index.js insère d'avance le menu et la carte des vins dans trois pages (pour les moteurs de recherche et les IA).
 {
   "name": "site-recto-verso",
   "compatibility_date": "2026-12-01",
+  "main": "worker/index.js",
   "assets": {
     "directory": "./",
+    "binding": "ASSETS",
+    "run_worker_first": ["/", "/a-boire/", "/carte-des-vins/"],
     "not_found_handling": "404-page",
     "html_handling": "auto-trailing-slash"
   }

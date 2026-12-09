@@ -31,6 +31,8 @@ dictées. Écrire en français québécois, ton chaleureux et simple, comme le r
 | Redirections des anciennes adresses | `_redirects` |
 | Réglages Cloudflare (page 404) | `wrangler.jsonc` |
 | Pages pour Google | `sitemap.xml`, `robots.txt` (ajouter toute nouvelle page au sitemap) |
+| Résumé pour les IA (ChatGPT, Claude, etc.) | `llms.txt` |
+| Pré-affichage des menus pour les robots | `worker/index.js` |
 
 **Attention :** l'en-tête, le menu de navigation, l'infolettre, le pied de page (heures, adresse)
 et la fenêtre de réservation sont répétés dans chaque page HTML. Un changement d'heures,
@@ -50,6 +52,19 @@ et les `index.html` de chaque dossier). Les heures apparaissent aussi dans la se
 Emplacements des photos sur l'accueil : héros (`petoncles.jpg` sur ordinateur, `petoncles-mobile.jpg` sur cellulaire, dans une balise `<picture>`), présentation (grande photo `table-partage.jpg` sous le bouton « Découvrir le menu »), tuiles À boire (`cocktail.jpg`) et Carte des vins (`cave.jpg`),
 chef (`chef-truite.jpg`, et la photo d'équipe `equipe.jpg` sous les distinctions), Nous joindre (`facade.jpg`). Non utilisées pour l'instant :
 `bruno.jpg`, `plat-1.jpg`, `plat-2.jpg`, `huitres.jpg`. `plat-3.jpg` sert seulement d'image de partage (Facebook, etc.) des autres pages.
+
+## Visibilité (Google et IA)
+
+- `worker/index.js` insère d'avance le menu du moment, la carte À boire et la carte des vins dans le
+  HTML, pour que les moteurs de recherche et les IA, qui n'exécutent pas toujours le JavaScript,
+  voient les plats et les vins. Il lit les liens des Sheets dans `assets/js/config.js`. Si on change
+  l'affichage d'un menu dans `carte.js` ou `cave.js`, faire le même changement dans `worker/index.js`.
+  En cas de pépin avec Google Sheets, il sert la page telle quelle.
+- Les données structurées (bloc `application/ld+json` en haut de `index.html`) décrivent le restaurant
+  pour Google : nom, adresse, téléphone, chef, distinctions. Un changement d'adresse, de téléphone,
+  d'heures ou de distinction se fait aussi là, et dans `llms.txt`.
+- Le nom, l'adresse et le téléphone doivent être écrits exactement pareil partout (site, fiche
+  Google, Bing, Apple, Facebook, annuaires).
 
 ## Ajouter un événement ou une annonce
 

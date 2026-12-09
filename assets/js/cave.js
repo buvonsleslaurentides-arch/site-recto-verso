@@ -136,6 +136,7 @@
     render();
   }).catch(function (e) {
     console.error("Carte des vins Recto Verso :", e);
+    if (list.hasAttribute("data-prerendu") && list.children.length) return;
     list.innerHTML = '<p class="carte__status">La carte ne s’affiche pas pour le moment. Demandez-la à votre serveur ou appelez au ' + C.telephone + ".</p>";
   });
 })();

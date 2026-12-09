@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://rectoverso.ca/</loc></url>
-  <url><loc>https://rectoverso.ca/a-boire/</loc></url>
-  <url><loc>https://rectoverso.ca/carte-des-vins/</loc></url>
-  <url><loc>https://rectoverso.ca/reserver/</loc></url>
-  <url><loc>https://rectoverso.ca/politique-de-confidentialite/</loc></url>
+  <url><loc>https://rectoverso.ca/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://rectoverso.ca/a-boire/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://rectoverso.ca/carte-des-vins/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://rectoverso.ca/reserver/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://rectoverso.ca/politique-de-confidentialite/</loc><lastmod>2026-12-09</lastmod></url>
 </urlset>
