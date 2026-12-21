@@ -80,6 +80,8 @@ date et heure (heure de l'Est). La section `.fetes` de l'accueil disparaît quan
 aucune carte. Les boutons « Commander » mènent à la boutique Square
 (`recto-verso-restaurant-traiteur-emporter.square.site/s/order?item=<identifiant de l'article>`).
 Une fois la période passée, retirer la section du code et les photos `fetes-*`.
+Si une offre est épuisée avant la date : remplacer son bouton « Commander » par
+`<p class="fete__vendu"><strong>Tout vendu!</strong> …</p>` et ajouter la classe `fete--vendu` à l'`article`.
 Le masquage sur le site ne retire pas l'article de la boutique Square : il faut aussi le retirer
 du canal en ligne ou mettre son stock à 0 dans Square.
 

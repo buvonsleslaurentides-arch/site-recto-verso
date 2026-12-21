@@ -349,3 +349,8 @@ body.no-scroll { overflow: hidden; }
 .equipe { max-width: 760px; margin: clamp(40px, 6vw, 64px) auto 0; text-align: center; }
 .equipe img { display: block; width: 100%; height: auto; border-radius: 4px; }
 .equipe figcaption { font-family: var(--font-script); color: var(--wine); font-size: 1.9rem; margin-top: 10px; }
+
+/* Offre épuisée (ex. « Tout vendu! ») */
+.fete__vendu { margin-top: auto; padding: 14px 16px; border: 2px solid var(--wine); border-radius: 4px; background: #fff; color: var(--ink); text-align: center; line-height: 1.5; }
+.fete__vendu strong { display: block; font-family: var(--font-title); font-size: 1.25rem; color: var(--wine); }
+.fete--vendu .fete__img img { filter: grayscale(.35); opacity: .85; }
