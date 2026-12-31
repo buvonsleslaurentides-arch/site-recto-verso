@@ -75,11 +75,13 @@ async function menuSpecial(url, env) {
     if (!r.ok) return null;
     const m = await r.json();
     const fin = Date.parse(m.jusqua);
-    if (isNaN(fin) || Date.now() >= fin || !m.plats || !m.plats.length) return null;
+    if (isNaN(fin) || Date.now() >= fin || !m.sections || !m.sections.length) return null;
     const html = renduCarte({
-      menu: m.plats.map((p, i) => ({ ...p, afficher: "OUI", section: m.section, ordre: String(i + 1) })),
-      sections: [{ section: m.section, afficher: "OUI", textedefin: m.fin }]
+      menu: m.sections.flatMap((s) => s.plats.map((p, i) => ({ ...p, afficher: "OUI", section: s.section, ordre: String(i + 1) }))),
+      sections: m.sections.map((s, i) => ({ section: s.section, afficher: "OUI", ordre: String(i + 1), textedefin: s.fin })),
+      fournisseurs: Object.entries(m.abreviations || {}).map(([abreviation, nomcomplet]) => ({ abreviation, nomcomplet, afficher: "OUI" }))
     });
+    if (!html) return null;
     return { html, titre: m.titre, surtitre: m.surtitre };
   } catch (e) {
     console.error("Menu spécial Recto Verso :", e && e.message);

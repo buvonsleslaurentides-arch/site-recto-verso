@@ -2,16 +2,93 @@
   "jusqua": "2027-01-01T15:00:00-05:00",
   "surtitre": "Soirée du 31 décembre",
   "titre": "Menu de la Saint-Sylvestre",
-  "section": "Saint-Sylvestre",
-  "plats": [
-    { "nom": "Acras de carottes", "description": "Citrouille lactofermentée, piment Goria" },
-    { "nom": "Esturgeon QC fumé", "description": "Céleri confit, crème acidulée, choux pickles" },
-    { "nom": "Raviolis de homard de Gaspésie", "description": "Bisque, beurre fumé, tomates cerises préservées" },
-    { "nom": "Beigne au levain", "description": "Beurre maître d’hôtel, courgette, salsa verde" },
-    { "nom": "Pleine Lune crémeux", "description": "Gratin de panais, pommes de terre, fenouil, clémentine, truffe" },
-    { "nom": "Mignon de bœuf QC", "description": "Chanterelles, framboises préservées, topinambours" },
-    { "nom": "Tartelette fine", "description": "Foie gras de canard, boudin noir, miel de La Garde, verdurette de l’Artisan" },
-    { "nom": "Sabayon au champagne", "description": "Chocolat, poire pochée, prune, carvi sauvage" }
+  "sections": [
+    {
+      "section": "Saint-Sylvestre",
+      "plats": [
+        {
+          "nom": "Acras de carottes",
+          "description": "Citrouille lactofermentée, piment Goria"
+        },
+        {
+          "nom": "Esturgeon QC fumé",
+          "description": "Céleri confit, crème acidulée, choux pickles"
+        },
+        {
+          "nom": "Raviolis de homard de Gaspésie",
+          "description": "Bisque, beurre fumé, tomates cerises préservées"
+        },
+        {
+          "nom": "Beigne au levain",
+          "description": "Beurre maître d’hôtel, courgette, salsa verde"
+        },
+        {
+          "nom": "Pleine Lune crémeux",
+          "description": "Gratin de panais, pommes de terre, fenouil, clémentine, truffe"
+        },
+        {
+          "nom": "Mignon de bœuf QC",
+          "description": "Chanterelles, framboises préservées, topinambours"
+        },
+        {
+          "nom": "Tartelette fine",
+          "description": "Foie gras de canard, boudin noir, miel de La Garde, verdurette de l’Artisan"
+        },
+        {
+          "nom": "Sabayon au champagne",
+          "description": "Chocolat, poire pochée, prune, carvi sauvage"
+        }
+      ],
+      "fin": "175 $/personne"
+    },
+    {
+      "section": "Menu à la carte",
+      "plats": [
+        {
+          "nom": "Acras de carottes",
+          "prix": "26",
+          "description": "Citrouille lactofermentée, piment Goria"
+        },
+        {
+          "nom": "Pétoncles IDLM",
+          "prix": "24",
+          "description": "Radis, concombres, fraises préservées"
+        },
+        {
+          "nom": "Raviolis de pintade LFDCA",
+          "prix": "32",
+          "description": "Kimchi, tomates, épinards"
+        },
+        {
+          "nom": "Beigne au levain",
+          "prix": "16",
+          "description": "Beurre maître d’hôtel, courgette, salsa verde"
+        },
+        {
+          "nom": "Œufs farcis",
+          "prix": "24",
+          "description": "Herbes, omble fumé, beurre"
+        },
+        {
+          "nom": "Soupe de choux-fleurs",
+          "prix": "18",
+          "description": "Kale, poires, salsa verde"
+        },
+        {
+          "nom": "Huîtres Conway Pearl",
+          "prix": "24",
+          "description": "Choux Cavalier, poires, Pied de Vent"
+        },
+        {
+          "nom": "Morue sauvage",
+          "prix": "45",
+          "description": "Maitake, fenouil, mactres de Stimpson"
+        }
+      ]
+    }
   ],
-  "fin": "175 $/personne"
+  "abreviations": {
+    "IDLM": "Îles-de-la-Madeleine",
+    "LFDCA": "La Fermette des Cent Acres"
+  }
 }
