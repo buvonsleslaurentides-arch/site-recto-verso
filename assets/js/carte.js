@@ -5,6 +5,8 @@
   document.querySelectorAll("[data-carte]").forEach(function (root) {
     var cfg = C.sheets[root.getAttribute("data-carte")];
     if (!cfg) return;
+    // Menu spécial d'un soir inséré par le serveur (assets/menu-special.json) : ne pas le remplacer.
+    if (root.hasAttribute("data-special")) return;
     // Si le serveur a déjà inséré la carte (data-prerendu), on la garde affichée pendant la mise à jour.
     var prerendu = root.hasAttribute("data-prerendu") && root.children.length;
     if (!prerendu) root.innerHTML = '<p class="carte__status">Chargement…</p>';

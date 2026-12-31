@@ -73,6 +73,12 @@ la section Pour emporter (`.takeout`) : titre, date, courte description, bouton.
 section quand l'événement est passé. Si l'événement a une billetterie Libro, mettre le lien
 Libro fourni sur le bouton.
 
+## Menu spécial d'un soir (ex. Saint-Sylvestre)
+
+`assets/menu-special.json` remplace tout le menu du moment sur l'accueil jusqu'à la date et l'heure de
+`jusqua` (heure de l'Est : `-05:00` l'hiver, `-04:00` l'été). Ensuite, le menu ordinaire du Google Sheet revient tout seul.
+Pour un nouveau menu spécial : changer les plats, les titres et `jusqua`. C'est `worker/index.js` qui l'affiche.
+
 ## Offres datées (ex. menus des Fêtes)
 
 Un élément qui porte `data-jusqua="AAAA-MM-JJTHH:MM:SS-05:00"` disparaît tout seul du site à cette

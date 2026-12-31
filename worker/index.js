@@ -33,8 +33,11 @@ export default {
     const reponse = await env.ASSETS.fetch(req);
     if (reponse.status !== 200 || !(reponse.headers.get("content-type") || "").includes("text/html")) return reponse;
 
-    let fragment = null;
-    try {
+    // Menu spécial d'un soir (assets/menu-special.json) : remplace le menu du moment jusqu'à sa date de fin.
+    const special = page.feuille === "menu" ? await menuSpecial(url, env) : null;
+
+    let fragment = special ? special.html : null;
+    if (!special) try {
       fragment = await avecDelai(fragmentPour(page, url, env, ctx), DELAI_MAX);
     } catch (e) {
       console.error("Pré-affichage Recto Verso :", e && e.message);
@@ -46,16 +49,43 @@ export default {
     entetes.delete("Content-Length");
     entetes.set("Cache-Control", "public, max-age=0, must-revalidate");
     const sortie = new Response(reponse.body, { status: 200, headers: entetes });
-    return new HTMLRewriter()
+    const pageHtml = new HTMLRewriter();
+    if (special) {
+      pageHtml
+        .on("#menu .section-head .eyebrow", { element(el) { el.setInnerContent(special.surtitre); } })
+        .on("#menu .section-head h2", { element(el) { el.setInnerContent(special.titre); } });
+    }
+    return pageHtml
       .on(page.selecteur, {
         element(el) {
           el.setInnerContent(fragment, { html: true });
           el.setAttribute("data-prerendu", "");
+          if (special) el.setAttribute("data-special", "");
         }
       })
       .transform(sortie);
   }
 };
+
+/* ---------- Menu spécial daté ---------- */
+
+async function menuSpecial(url, env) {
+  try {
+    const r = await env.ASSETS.fetch(new Request(new URL("/assets/menu-special.json", url)));
+    if (!r.ok) return null;
+    const m = await r.json();
+    const fin = Date.parse(m.jusqua);
+    if (isNaN(fin) || Date.now() >= fin || !m.plats || !m.plats.length) return null;
+    const html = renduCarte({
+      menu: m.plats.map((p, i) => ({ ...p, afficher: "OUI", section: m.section, ordre: String(i + 1) })),
+      sections: [{ section: m.section, afficher: "OUI", textedefin: m.fin }]
+    });
+    return { html, titre: m.titre, surtitre: m.surtitre };
+  } catch (e) {
+    console.error("Menu spécial Recto Verso :", e && e.message);
+    return null;
+  }
+}
 
 function avecDelai(promesse, ms) {
   return Promise.race([promesse, new Promise((r) => setTimeout(() => r(null), ms))]);

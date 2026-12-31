@@ -1,0 +1,17 @@
+{
+  "jusqua": "2027-01-01T15:00:00-05:00",
+  "surtitre": "Soirée du 31 décembre",
+  "titre": "Menu de la Saint-Sylvestre",
+  "section": "Saint-Sylvestre",
+  "plats": [
+    { "nom": "Acras de carottes", "description": "Citrouille lactofermentée, piment Goria" },
+    { "nom": "Esturgeon QC fumé", "description": "Céleri confit, crème acidulée, choux pickles" },
+    { "nom": "Raviolis de homard de Gaspésie", "description": "Bisque, beurre fumé, tomates cerises préservées" },
+    { "nom": "Beigne au levain", "description": "Beurre maître d’hôtel, courgette, salsa verde" },
+    { "nom": "Pleine Lune crémeux", "description": "Gratin de panais, pommes de terre, fenouil, clémentine, truffe" },
+    { "nom": "Mignon de bœuf QC", "description": "Chanterelles, framboises préservées, topinambours" },
+    { "nom": "Tartelette fine", "description": "Foie gras de canard, boudin noir, miel de La Garde, verdurette de l’Artisan" },
+    { "nom": "Sabayon au champagne", "description": "Chocolat, poire pochée, prune, carvi sauvage" }
+  ],
+  "fin": "175 $/personne"
+}
